@@ -77,7 +77,7 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 <div align="center">
 
-![trophy](https://github-profile-trophy-winning.vercel.app/?username=harismuda&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10&margin-h=10)
+![trophy](https://github-trophies.vercel.app/?username=harismuda&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10&margin-h=10)
 
 </div>
 
