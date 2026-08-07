@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D20,100:4479A1&height=200&section=header&text=Haris%20Iskandar%20Muda&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Fullstack%20Developer%20%7C%20IT%20Applications&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=FF2D20&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%7C+Node.js+%7C+Laravel;2%2B+Tahun+di+IT+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=FF2D20&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%7C+Node.js+%7C+Laravel;IT+Applications" alt="Typing SVG" />
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ## ✨ Tentang Saya
 
-Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications** dengan pengalaman **2+ tahun**, sambil melanjutkan kuliah **Teknik Informatika** di Universitas Dian Nusantara (kelas karyawan). Saya fokus sebagai **Fullstack Developer** — membangun, mengembangkan, dan merawat aplikasi/website untuk berbagai kebutuhan bisnis, dari sisi database, API, hingga tampilan.
+Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**, sambil melanjutkan kuliah **Teknik Informatika** di Universitas Dian Nusantara (kelas karyawan). Saya fokus sebagai **Fullstack Developer** — membangun, mengembangkan, dan merawat aplikasi/website untuk berbagai kebutuhan bisnis, dari sisi database, API, hingga tampilan.
 
 <table>
 <tr>
@@ -64,8 +64,8 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=harismuda&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harismuda&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
+<img src="https://github-stats-extended.vercel.app/api?username=harismuda&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=harismuda&layout=compact&theme=tokyonight&hide_border=true" width="42%" />
 
 <img src="https://streak-stats.demolab.com/?user=harismuda&theme=tokyonight&hide_border=true" width="60%" />
 
@@ -77,7 +77,7 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 <div align="center">
 
-![trophy](https://github-profile-trophy.vercel.app/?username=harismuda&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10&margin-h=10)
+![trophy](https://github-profile-trophy-winning.vercel.app/?username=harismuda&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10&margin-h=10)
 
 </div>
 
