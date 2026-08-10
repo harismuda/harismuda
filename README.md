@@ -1,10 +1,4 @@
 <div align="center">
-
-<!--
-  PENTING: banner di bawah pakai file galaxy-banner.svg yang saya buatkan terpisah.
-  1. Upload galaxy-banner.svg ke root repo profil kamu (repo bernama sama dengan username: harismuda/harismuda)
-  2. Ganti "main" di URL raw di bawah kalau branch default kamu "master"
--->
 <img src="https://raw.githubusercontent.com/harismuda/harismuda/main/galaxy-banner.svg" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Fullstack+Developer+%F0%9F%9A%80;React+%7C+Node.js+%7C+Laravel;Menjelajahi+Galaksi+Kode+%E2%9C%A8;Kuliah+sambil+Ngoding+%F0%9F%92%BB" alt="Typing SVG" />
@@ -88,11 +82,7 @@ Hai! Saya **Haris Iskandar Muda** 🌌 — saat ini berperan sebagai **IT Applic
 
 ## 🌌 Aktivitas Terbaru
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=harismuda&theme=react-dark&hide_border=true&area=true" width="90%"/>
-
-</div>
+-
 
 ## 📬 Hubungi Saya
 
