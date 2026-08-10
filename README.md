@@ -90,10 +90,7 @@ Hai! Saya **Haris Iskandar Muda** 🌌 — saat ini berperan sebagai **IT Applic
 
 <div align="center">
 
-<!--START_SECTION:activity-->
-<!-- Diisi otomatis kalau kamu pasang GitHub Action "github-readme-activity-graph" atau "readme-activity-box" -->
-<img src="https://activity-graph.herokuapp.com/graph?username=harismuda&theme=react-dark&hide_border=true&area=true" width="90%"/>
-<!--END_SECTION:activity-->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harismuda&theme=react-dark&hide_border=true&area=true" width="90%"/>
 
 </div>
 
