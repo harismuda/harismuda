@@ -1,20 +1,27 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2D20,100:4479A1&height=200&section=header&text=Haris%20Iskandar%20Muda&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Fullstack%20Developer%20%7C%20IT%20Applications&descAlignY=55&descSize=18" width="100%"/>
+<!--
+  PENTING: banner di bawah pakai file galaxy-banner.svg yang saya buatkan terpisah.
+  1. Upload galaxy-banner.svg ke root repo profil kamu (repo bernama sama dengan username: harismuda/harismuda)
+  2. Ganti "main" di URL raw di bawah kalau branch default kamu "master"
+-->
+<img src="https://raw.githubusercontent.com/harismuda/harismuda/main/galaxy-banner.svg" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&duration=3000&pause=800&color=FF2D20&center=true&vCenter=true&width=600&lines=Fullstack+Developer;React+%7C+Node.js+%7C+Laravel;IT+Applications" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Fullstack+Developer+%F0%9F%9A%80;React+%7C+Node.js+%7C+Laravel;Menjelajahi+Galaksi+Kode+%E2%9C%A8;Kuliah+sambil+Ngoding+%F0%9F%92%BB" alt="Typing SVG" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04020c,50:4479A1,100:FF2D20&height=4&section=header" width="100%"/>
 
 </div>
 
----
+<br/>
 
 ## ✨ Tentang Saya
 
-Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**, sambil melanjutkan kuliah **Teknik Informatika** di Universitas Dian Nusantara (kelas karyawan). Saya fokus sebagai **Fullstack Developer** — membangun, mengembangkan, dan merawat aplikasi/website untuk berbagai kebutuhan bisnis, dari sisi database, API, hingga tampilan.
+Hai! Saya **Haris Iskandar Muda** 🌌 — saat ini berperan sebagai **IT Applications**, sambil melanjutkan kuliah **Teknik Informatika** di Universitas Dian Nusantara (kelas karyawan). Saya fokus sebagai **Fullstack Developer** — membangun, mengembangkan, dan merawat aplikasi/website untuk berbagai kebutuhan bisnis, dari sisi database, API, hingga tampilan.
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🔧 Yang Saya Kerjakan
 - 🌐 **Fullstack Development** — dari database, API, hingga UI
@@ -23,19 +30,21 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 - 🤖 **AI Projects** — eksplorasi ide di [smojo.ai](https://smojo.ai)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 📌 Fokus Saat Ini
-- Memperdalam React, TypeScript & Node.js
-- Eksplorasi MongoDB & Redis untuk sistem skalabel
-- Mengeksplorasi integrasi AI ke produk digital
-- Kuliah sambil bekerja — belajar manajemen waktu 😄
+- 🪐 Memperdalam React, TypeScript & Node.js
+- 🌠 Eksplorasi MongoDB & Redis untuk sistem skalabel
+- 🌌 Mengeksplorasi integrasi AI ke produk digital
+- ⏳ Kuliah sambil bekerja — belajar manajemen waktu 😄
 
 </td>
 </tr>
 </table>
 
----
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=gradient&customColorList=6,11,20&height=1&width=1000" width="80%"/>
+</div>
 
 ## 🛠️ Tools & Teknologi
 
@@ -58,8 +67,6 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 </div>
 
----
-
 ## 📊 Statistik GitHub
 
 <div align="center">
@@ -71,8 +78,6 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 </div>
 
----
-
 ## 🏆 Prestasi GitHub
 
 <div align="center">
@@ -81,7 +86,16 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 </div>
 
----
+## 🌌 Aktivitas Terbaru
+
+<div align="center">
+
+<!--START_SECTION:activity-->
+<!-- Diisi otomatis kalau kamu pasang GitHub Action "github-readme-activity-graph" atau "readme-activity-box" -->
+<img src="https://activity-graph.herokuapp.com/graph?username=harismuda&theme=react-dark&hide_border=true&area=true" width="90%"/>
+<!--END_SECTION:activity-->
+
+</div>
 
 ## 📬 Hubungi Saya
 
@@ -98,6 +112,6 @@ Hai! Saya **Haris Iskandar Muda**, saat ini berperan sebagai **IT Applications**
 
 ### Mari bangun sesuatu yang luar biasa bersama! 🚀
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4479A1,100:FF2D20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:04020c,50:4479A1,100:FF2D20&height=100&section=footer" width="100%"/>
 
 </div>
