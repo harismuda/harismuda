@@ -1,4 +1,5 @@
 <div align="center">
+
 <img src="https://raw.githubusercontent.com/harismuda/harismuda/main/galaxy-banner.svg" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=650&lines=Fullstack+Developer+%F0%9F%9A%80;React+%7C+Node.js+%7C+Laravel;Menjelajahi+Galaksi+Kode+%E2%9C%A8;Kuliah+sambil+Ngoding+%F0%9F%92%BB" alt="Typing SVG" />
@@ -79,10 +80,6 @@ Hai! Saya **Haris Iskandar Muda** 🌌 — saat ini berperan sebagai **IT Applic
 ![trophy](https://github-trophies.vercel.app/?username=harismuda&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10&margin-h=10)
 
 </div>
-
-## 🌌 Aktivitas Terbaru
-
--
 
 ## 📬 Hubungi Saya
 
