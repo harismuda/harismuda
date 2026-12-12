@@ -1,3 +1,5 @@
+English | [Bahasa Indonesia](./README.id.md)
+
 # Haris Iskandar Muda
 
 Fullstack developer currently working in IT Applications while studying Computer Science at Universitas Dian Nusantara.
